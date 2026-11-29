@@ -28,7 +28,9 @@
 * **Actionable Next Steps:**
 
  **1. Enforce HIMS Data Governance:** Mandate that all patient admissions are recorded through the Hospital Information Management System (HIMS) with a required specialty field to prevent future "Unknown" classifications.
+ 
   **2. Conduct a Retrospective Data Audit:** Initiate a review of the existing "Unknown" specialty admissions to retroactively classify them where possible, establishing a reliable baseline for accurate analysis.
+  
   **3. Defer Specialty-Specific Staffing Changes:** Due to the high volume of unclassified admissions, reliable workforce allocation recommendations cannot be made at this time. Prioritize data quality improvements before attempting to rebalance staff across specialties.
 
 
