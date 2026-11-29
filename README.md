@@ -34,4 +34,15 @@
       **3. Defer Specialty-Specific Staffing Changes:** Due to the high volume of unclassified admissions, reliable workforce allocation recommendations cannot be made at this time. Prioritize data quality improvements before attempting to rebalance staff across specialties.
 
 
+### 4. How do average length of stay (LOS) and lab procedure volume vary across primary payer categories and admission types?
+<img width="723" height="723" alt="image" src="https://github.com/user-attachments/assets/a493a14b-b29f-4c86-b1ac-01e1bf1cafc9" />
+
+
+### Key Highlights and Answer
+* **Reason for Admission Drives Test Volume:** How a patient enters the hospital (admission type) has the biggest impact on lab tests. Emergency and Trauma patients average 43 to 52 lab tests per stay, while scheduled (Elective) patients average 32 to 35 lab tests.
+* **Insurance Differences Are Minor:** Within the same admission type, patients with different insurance types receive roughly the same number of lab tests (for example, Elective stays differ by only 3 tests across insurance groups).
+* **Trauma Patients Have the Highest Care Needs:** Patients admitted through Trauma Centers with Commercial insurance have the longest average hospital stays (6 days) and the highest number of lab tests (52 tests).
+* **Patient Health, Not Insurance, Explains High Test Counts:** Patients on government programs (like Medicare) are generally older and have more medical conditions. Their higher test counts reflect complex health needs rather than unnecessary testing.
+
+
 
