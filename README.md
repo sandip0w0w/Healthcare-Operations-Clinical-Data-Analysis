@@ -27,11 +27,11 @@
 * **Data Quality & Operational Risks:** Approximately 49% of patients are admitted by physicians with an unspecified or "Unknown" specialty. This critical data gap indicates that nearly half of all admissions may lack proper routing to specialized care units, posing potential compliance and regulatory risks. Furthermore, this obscures true patient demand, hindering accurate workforce planning and potentially masking understaffing within defined specialties.
 * **Actionable Next Steps:**
 
- **1. Enforce HIMS Data Governance:** Mandate that all patient admissions are recorded through the Hospital Information Management System (HIMS) with a required specialty field to prevent future "Unknown" classifications.
+      **1. Enforce HIMS Data Governance:** Mandate that all patient admissions are recorded through the Hospital Information Management System (HIMS) with a required specialty field to prevent future "Unknown" classifications.
  
-  **2. Conduct a Retrospective Data Audit:** Initiate a review of the existing "Unknown" specialty admissions to retroactively classify them where possible, establishing a reliable baseline for accurate analysis.
+      **2. Conduct a Retrospective Data Audit:** Initiate a review of the existing "Unknown" specialty admissions to retroactively classify them where possible, establishing a reliable baseline for accurate analysis.
   
-  **3. Defer Specialty-Specific Staffing Changes:** Due to the high volume of unclassified admissions, reliable workforce allocation recommendations cannot be made at this time. Prioritize data quality improvements before attempting to rebalance staff across specialties.
+      **3. Defer Specialty-Specific Staffing Changes:** Due to the high volume of unclassified admissions, reliable workforce allocation recommendations cannot be made at this time. Prioritize data quality improvements before attempting to rebalance staff across specialties.
 
 
 
