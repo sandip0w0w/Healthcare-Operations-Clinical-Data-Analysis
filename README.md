@@ -1,4 +1,4 @@
-# HealthCare-Analysis
+# Healthcare Operations & Clinical Data Analysis
 
 ## Executive Summary
 This repository contains an operational and data quality analysis evaluating patient admission dynamics, data integrity, physician specialty utilization, and laboratory test volume across hospital encounters. 
