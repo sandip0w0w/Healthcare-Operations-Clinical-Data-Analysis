@@ -1,6 +1,10 @@
 # HealthCare-Analysis
 
-### Business Questions
+## Executive Summary
+This repository contains an operational and data quality analysis evaluating patient admission dynamics, data integrity, physician specialty utilization, and laboratory test volume across hospital encounters. 
+While hospital operations handle significant volume through Emergency (**53.05%**) and Urgent/Elective pathways (**36.7%**), major data quality gaps—specifically unmapped admission types (**10.22%**) and missing medical specialties (**49%**) currently obscure operational demand and introduce financial and compliance risks.
+
+## Business Questions
 ### 1. What percentage of total hospital admissions does each admission type represent, and how can these ratios guide bed management, cross-ward flex staffing, and alternate capacity strategies (such as reallocating underutilized Trauma or Newborn beds during Emergency surge periods)? 
 <img width="447" height="237" alt="image" src="https://github.com/user-attachments/assets/5111d301-e3d1-4082-96a0-5797f3911f4b" />
 
@@ -43,6 +47,25 @@
 * **Insurance Differences Are Minor:** Within the same admission type, patients with different insurance types receive roughly the same number of lab tests (for example, Elective stays differ by only 3 tests across insurance groups).
 * **Trauma Patients Have the Highest Care Needs:** Patients admitted through Trauma Centers with Commercial insurance have the longest average hospital stays (6 days) and the highest number of lab tests (52 tests).
 * **Patient Health, Not Insurance, Explains High Test Counts:** Patients on government programs (like Medicare) are generally older and have more medical conditions. Their higher test counts reflect complex health needs rather than unnecessary testing.
+
+
+## Strategic Summary Matrix
+
+| Focus Area | Key Observation | Operational Risk | Business Impact |
+| :--- | :--- | :--- | :--- |
+| **Admission & Bed Volume** | ER admissions account for **53.05%** of total volume (4-day ALOS), while Urgent stays average **5 days**. | Bed bottlenecks during peak ER surges and misaligned staffing on Urgent floors. | Increased wait times, ED crowding, and reduced patient throughput. |
+| **Admission Data Integrity** | **10.22%** of encounters are recorded as "Not Mapped" (4-day ALOS). | Misrepresented department utilization and cost allocation. | Revenue reporting exposure and compliance audit risks. |
+| **Specialty Data Governance** | **49%** of admissions lack a recorded specialty ("Unknown Medical Specialty"). | Inability to track specialty demand or establish evidence-based staffing ratios. | Suboptimal clinical workforce allocation and operational inefficiency. |
+| **Lab Utilization & Payers** | Admission acuity (Emergency/Trauma: 43–52 labs) is the main driver of lab volume, not payer type. | Misinterpreting higher Medicare lab counts as over-utilization rather than clinical need. | Ineffective cost-cutting strategies targeting insurance groups instead of care pathways. |
+
+---
+
+## Action Plan
+
+1. **Capacity Management:** Establish automated surge triggers to shift staffing and utilize underutilized beds (e.g., Newborn/Trauma overflow) during ER intake surges.
+2. **Data Governance:** Update HIMS system validation to make admission type and physician specialty mandatory fields upon registration.
+3. **Data Remediation:** Instruct HIM to conduct retrospective chart audits on the 10.22% "Not Mapped" admissions and 49% "Unknown Specialty" records.
+4. **Utilization Reviews:** Shift clinical performance audits to focus on admission acuity pathways rather than payer categories.
 
 
 
